@@ -25,8 +25,8 @@
 
 ### 1. Clone the Repository  
 ```bash
-git clone https://github.com/darshan1654/AI-CCTV-PPE-Detection.git
-cd ai-ppe-detection
+git clone https://github.com/shrawani0808/PPE_Detection.git
+cd PPE_Detection
 ```
 
 ### 2. Install Dependencies  
